@@ -1,4 +1,7 @@
 # Tama Synth Project
+
+> **Status, December 2026: archived.** Tama Synth tried physical-modelling synths for Sonic Pi, starting with a talking drum, in November 2016. It stopped after that first synth; the repository doesn't record why. Physical models came back much later in Vane's WindCore and MiniSax.
+
 An attempt at building new synths for [Sonic Pi](http://sonic-pi.net), primarily using Physical Modelling. 
 
 # Background
